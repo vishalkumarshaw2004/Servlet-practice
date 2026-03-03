@@ -15,4 +15,20 @@
   <servlet-name>home</servlet-name>
   <url-pattern>/home</url-pattern>
   </servlet-mapping>
+  
+  <context-param>
+  <param-name>LoggingFilter</param-name>
+  <param-value>0</param-value>
+  </context-param>
+  
+  <filter>
+      <filter-name>LoggingFilter</filter-name>
+        <filter-class>org.servlettraining.com.filter.LoggingFilter</filter-class>
+  </filter>
+  
+  <filter-mapping>
+      <filter-name>LoggingFilter</filter-name>
+      <url-pattern>/*</url-pattern>
+      </filter-mapping>
+  
 </web-app>

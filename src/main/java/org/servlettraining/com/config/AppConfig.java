@@ -29,11 +29,11 @@ public class AppConfig {
                 "org.postgresql.Driver");
 
         ds.setUrl(
-                "jdbc:postgresql://localhost:5432/postgres");
+                "jdbc:postgresql://localhost:5432/trainingdb");
 
         ds.setUsername("postgres");
 
-        ds.setPassword("root");
+        ds.setPassword("1234");
 
         return ds;
     }
@@ -55,8 +55,7 @@ public class AppConfig {
                 new HibernateJpaVendorAdapter();
 
         factory.setJpaVendorAdapter(adapter);
-
-
+ 
         Properties props = new Properties();
 
         props.put(

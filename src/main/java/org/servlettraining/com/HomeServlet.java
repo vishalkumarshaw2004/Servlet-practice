@@ -27,8 +27,8 @@ public class HomeServlet extends HttpServlet {
 //		.append("Hello, this is HTML in doGet served by HomeServlet!")
 //		.append("</h1></body></head></html>");
 
-		response.sendRedirect("home.jsp");// agar data nahi bhejna sirf redirect krna hai to isko use krenge
-//		RequestDispatcher rd=request.getRequestDispatcher("home.jsp");// agar data bhejna chah rha hai to requestDispatcher use krenge
+		response.sendRedirect("home.jsp");//
+//		RequestDispatcher rd=request.getRequestDispatcher("home.jsp");//
 //		request.setAttribute("greet", mssg);
 //		rd.forward(request, response);
 
